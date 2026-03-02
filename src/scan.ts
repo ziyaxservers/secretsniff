@@ -24,7 +24,7 @@ function isBinary(path: string): boolean {
   }
 }
 
-function scanText(text: string, display: string, rules: SecretRule[]): SecretFinding[] {
+export function scanText(text: string, display: string, rules: SecretRule[] = RULES): SecretFinding[] {
   const out: SecretFinding[] = [];
   const lines = text.split(/\r?\n/);
   lines.forEach((line, i) => {
