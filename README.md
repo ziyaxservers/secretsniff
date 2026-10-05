@@ -4,9 +4,10 @@ Git-aware secret scanner for pre-commit use. Written in TypeScript.
 
 ## Features
 
-- detects AWS/GitHub/Slack/Stripe/Google keys, private keys, JWTs, generic secrets
+- detects AWS/GitHub/Slack/Stripe/Google/OpenAI/npm/SendGrid keys, private keys, JWTs, generic secrets
 - Shannon-entropy filter, redacted output
 - `--staged` mode scans only staged files — drop-in pre-commit hook
+- usable as a library: `scanTree`, `scanStaged`, `scanText`
 
 ## Build
 
@@ -25,6 +26,14 @@ node dist/cli.js -f json .
 ## Requirements
 
 Node.js 18+ and npm.
+
+## Tests
+
+```
+npm test
+```
+
+CI runs the build and tests on Node 18, 20 and 22 for every push and pull request.
 
 ## Scope / ethics
 
