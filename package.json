@@ -1,0 +1,24 @@
+{
+  "name": "secretsniff",
+  "version": "1.0.0",
+  "description": "Git-aware secret scanner: catches leaked credentials in the working tree or staged changes before they are committed.",
+  "type": "module",
+  "bin": {
+    "secretsniff": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/cli.js",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": ["security", "secrets", "credentials", "git", "pre-commit", "scanner"],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.6.0",
+    "@types/node": "^22.0.0"
+  }
+}
